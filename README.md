@@ -22,10 +22,9 @@
 ## Local Setup & Installation
 
 1. **Clone the repository and install dependencies:**
-    ```bash
-    git clone <your-github-repo-url>
-    cd restaurant-reservations-main
-    npm install
-    npm install --prefix ./front-end --legacy-peer-deps
-    npm install --prefix ./back-end
-    ```
+   ```bash
+   git clone [https://github.com/codedbypriyanshi/tableflow-restaurant-reservation.git](https://github.com/codedbypriyanshi/tableflow-restaurant-reservation.git)
+   cd tableflow-restaurant-reservation
+   npm install
+   npm install --prefix ./front-end --legacy-peer-deps
+   npm install --prefix ./back-end
