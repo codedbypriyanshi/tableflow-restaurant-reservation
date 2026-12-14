@@ -1,0 +1,85 @@
+:root {
+    --dark-text: #1e293b;
+    --primary-blue: #0d9488;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #f8fafc;
+}
+
+h1 {
+    font-size: 2rem;
+    line-height: 2.5rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--dark-text);
+}
+
+h2 {
+    font-size: 1.25rem;
+    line-height: 2rem;
+    font-weight: 700;
+    color: var(--dark-text);
+}
+
+h3 {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--dark-text);
+}
+
+p {
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 400;
+    color: var(--dark-text);
+    margin: 0;
+}
+
+.btn {
+    font-size: 1rem;
+    line-height: 1.25rem;
+    font-weight: 500;
+    padding: 10px 16px;
+}
+
+button.btn.btn-primary {
+    background-color: var(--primary-blue);
+    border: 1px solid var(--primary-blue);
+}
+
+button.btn.btn-primary:hover {
+    background-color: #0f766e;
+    border: 1px solid #0f766e;
+}
+
+button.btn.btn-outline-primary {
+    background-color: #ffffff;
+    color: var(--primary-blue);
+    border: 1px solid #cbd5e1;
+}
+
+button.btn.btn-outline-primary:hover {
+    background-color: #0d9488;
+    color: #fff;
+    border: 1px solid #0d9488;
+}
+
+.reservation-container,
+.form-container {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 0.75rem;
+    box-shadow: 0px 4px 12px 0px rgba(15, 23, 42, 0.06);
+}
+
+.table-card {
+    border: 1px solid #ccfbf1;
+}
+
+.table-filled {
+    background-color: #f0fdfa;
+}

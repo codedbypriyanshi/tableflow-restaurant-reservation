@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# production
+build/
+
+# environment variables
+.env
+.env.*
+
+# logs & system files
+npm-debug.log*
+.DS_Store
+.eslintcache
